@@ -1,0 +1,1 @@
+[https://cloudonaut.io/6-tips-and-tricks-for-aws-command-line-ninjas/](https://cloudonaut.io/6-tips-and-tricks-for-aws-command-line-ninjas/)
