@@ -1,0 +1,1 @@
+[https://github.com/widdix/aws-cf-templates/](https://github.com/widdix/aws-cf-templates/)
