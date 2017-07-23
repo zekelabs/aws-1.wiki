@@ -1,0 +1,1 @@
+[Link to the documentations of boto3 (AWS SDK for python)](https://boto3.readthedocs.io/en/latest/index.html)
